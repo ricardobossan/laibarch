@@ -123,7 +123,7 @@ alias \
     ric="cd ${HOME}/Documents/ricardo" \
     bys="cd ${HOME}/Documents/bys && ${EDITOR} ." \
     docs="cd ${HOME}/Documents/zettelkasten && ${EDITOR} ." \
-    reg="cd ${HOME}/Documents/registro && yazi ." \
+    reg="cd ${HOME}/Documents/registro" \
     cf="cd ${HOME}/.config" \
     cfz="${EDITOR} ${ZDOTDIR}/.zshrc" \
     cfb="${EDITOR} ${HOME}/.bashrc" \
