@@ -44,6 +44,7 @@ foot
 ttf-dejavu
 ttf-liberation
 noto-fonts
+noto-fonts-emoji
 wayland
 wayland-protocols
 wlroots0.19
