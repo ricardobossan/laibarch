@@ -150,7 +150,7 @@ Uses NetBird's own installer (`https://pkgs.netbird.io/install.sh`) to install o
 
 **Services enabled**:
 
-- System: NetworkManager, systemd-resolved, iwd, reflector, geoclue, fstrim.timer
+- System: NetworkManager, systemd-resolved, systemd-timesyncd, iwd, reflector, geoclue, fstrim.timer
 - User: pipewire, pipewire-pulse, wireplumber, syncthing
 
 ---

@@ -58,6 +58,7 @@ echo "Enabling and starting system services..."
 # Network services
 sudo systemctl enable --now NetworkManager && echo "  ✓ NetworkManager"
 sudo systemctl enable --now systemd-resolved && echo "  ✓ systemd-resolved"
+sudo systemctl enable --now systemd-timesyncd && echo "  ✓ systemd-timesyncd"
 sudo systemctl enable --now iwd && echo "  ✓ iwd"
 
 # Bluetooth services
